@@ -1,0 +1,30 @@
+Third-party components in Xargoned
+==================================
+
+Xargoned's own code is under the MIT License (LICENSE). These parts are not, and keep their own licenses.
+
+In both packages (source and Windows)
+-------------------------------------
+- Text-mode menu font: fonts/VGA8X16_CP437.FNT and fonts/VGA8X16_CP437_IBMROM.FNT are bitmap conversions of
+  "Px437 IBM VGA 8x16" by VileR (https://int10h.org/oldschool-pc-fonts/), under Creative Commons
+  Attribution-ShareAlike 4.0 International. Details: fonts/FONT_LICENSE.txt; license text: fonts/LICENSE_CC-BY-SA-4.0.TXT.
+
+- Nuked OPL3 (c) 2013-2020 Nuke.YKT (https://github.com/nukeykt/Nuked-OPL3), under the GNU Lesser General Public
+  License 2.1: nuked/opl3.c, nuked/opl3.h, the wrapper nuked/wrap_nuked.c and nuked/nuked.dll (built from those files
+  with nuked/build_nuked.bat; it can be replaced by your own build). License text: nuked/LICENSE-LGPL-2.1.txt.
+
+Only in the Windows package (Xargoned.exe, folder _internal)
+-------------------------------------------------------------
+The .exe is made with PyInstaller (https://pyinstaller.org) and carries these programs, unmodified:
+
+- Python (https://www.python.org), under the Python Software Foundation License.
+- pygame (https://www.pygame.org, source code: https://github.com/pygame/pygame), under the GNU Lesser General Public
+  License 2.1. Its files sit unchanged in the _internal folder and can be replaced by another build of pygame.
+- SDL 2 and its companion libraries SDL_mixer, SDL_image and SDL_ttf (https://www.libsdl.org), under the zlib license,
+  and the libraries pygame ships with them (FreeType, libpng, zlib, libjpeg, Ogg/Vorbis, FLAC, Opus, mpg123 and others),
+  each under its own license.
+- The PyInstaller bootloader, under the GPL 2 with an exception that allows distributing programs built with it
+  under any license.
+
+The license files that came with pygame, Python and PyInstaller, when the build found them, are in the licenses folder
+next to Xargoned.exe.

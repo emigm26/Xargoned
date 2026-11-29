@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Emi (Xargoned)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+About the original game
+
+Xargoned is a port of Xargon (c) 1992-1994 Allen Pilgrim, written from the C
+source code he released in 2008 under the "Kiloblaster and Xargon Freeware
+License". That license lets the code be used in any way, with two limits, and
+those limits also apply to this port and to anything made from it:
+  - do not release a game that resembles Xargon or Kiloblaster;
+  - nothing pornographic, illegal or immoral.
+This port is the same game and needs the original game files, which are not
+included. The Xargon name and game belong to their owners; Xargoned is an independent fan
+project, not affiliated with or endorsed by Allen Pilgrim.
+
+Some files have their own licenses (the text-mode font, Nuked OPL3, and the
+libraries inside the Windows build): see THIRD_PARTY_LICENSES.txt.
